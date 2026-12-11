@@ -28,7 +28,7 @@ listed=''
 if grep -Fxq 'safety-critical.txt' <<< "$entries"; then
   listed=$(gh api -H 'Accept: application/vnd.github.raw' "repos/$REPO/contents/.github/safety-critical.txt?ref=$BASE")
 fi
-# Public/Lucky Cat profile: changes to the CI workflow require owner review.
+# Changes to the CI workflow require owner review.
 rules=$(printf '%s\n%s\n%s\n' '^\.github/(scripts/safety\.sh|safety-critical\.txt|workflows/ci\.yml)$ :: changes the merge safety check itself' \
   '(^|/)(\.gitleaks|\.gitattributes$) :: changes what the secret scan sees' "$listed")
 fail=0
