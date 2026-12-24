@@ -11,7 +11,7 @@
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 
-Limerick, Ireland · [Portfolio](https://augbastos.dev) · [LinkedIn](https://www.linkedin.com/in/augustobastos) · [CV](https://augbastos.dev/cv) · [augustobastos@luckycat.ie](mailto:augustobastos@luckycat.ie)
+Limerick, Ireland · [Portfolio](https://augbastos.dev) · [LinkedIn](https://www.linkedin.com/in/augustobastos) · [CV](https://augbastos.dev/cv) · [hello@augbastos.dev](mailto:hello@augbastos.dev)
 
 <!-- devcard:start -->
 <picture>
